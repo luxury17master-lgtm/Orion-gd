@@ -1,0 +1,19 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "*",
+		"android": "*",
+		"mac": "*",
+		"ios": "*"
+	},
+	"id": "wammix.orion",
+	"name": "Orión",
+	"version": "v1.0.0",
+	"developer": "Wammix",
+	"description": "Panel flotante con interruptor Orión para acelerar entradas, salidas, mensajes y cambios de página.",
+	"resources": {
+		"sprites": [
+			"resources/*.png"
+		]
+	}
+}
